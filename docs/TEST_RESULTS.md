@@ -8,9 +8,10 @@ This file records what was actually run and what happened. Add a row every time 
 | --- | --- | --- | --- | --- |
 | 1 | 8 Nov 2026 | Osman's Windows computer, Python 3.13.14 | 154 | **154 passed** in 64.16 s (1 harmless library warning) |
 | 2 | 8 Nov 2026 | Development environment (Linux), after adding the SMS reply tests | 162 | **162 passed** |
-| 3 | | | | (fill in: run `python -m pytest` after applying the latest files, and paste the last line) |
+| 3 | 8 Nov 2026 | Osman's Windows computer, Python 3.13.14, after Pack G | 162 | **162 passed** |
 
 | 4 | 6 Dec 2026 | Abdulai's Windows computer, Python 3.13 | 185 | **185 passed** in 267.72 s (1 harmless library warning) |
+| 5 | 6 Dec 2026 | Osman's Windows computer, after the avatar, favicon and README changes | 185 | **185 passed** in 79.61 s (1 harmless library warning) |
 The tests use an in-memory database and a fake SMS sender, so they never send a real text.
 
 ## 2. Manual tests on the running app
@@ -56,7 +57,6 @@ The developer also ran browser scripts (Playwright) against a test copy of the a
 
 ## 5. Summary
 
-- Automated: 162 of 162 pass in the latest run.
+- Automated: 185 of 185 pass in the latest run.
 - Manual: 5 passed, 10 not yet run. Run MT-6 to MT-15 before the demo and record the results here.
 - Open defects: none known. Add any new ones to Section 4.
-| 3 | 8 Nov 2026 | Osman's Windows computer, Python 3.13.14, after Pack G | 162 | **162 passed** |
