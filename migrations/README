@@ -1,1 +1,5 @@
-Generic single-database configuration.
+Generic single-database configuration.Set these three values first in the terminal (the tests use an in-memory database and fake values, so no real SMS is sent):
+
+$env:DATABASE_URL = "sqlite://"
+$env:SECRET_KEY = "test-secret-key-that-is-at-least-32-characters-long"
+$env:ARKESEL_API_KEY = "test-placeholder"

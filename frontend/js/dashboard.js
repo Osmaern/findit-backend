@@ -50,6 +50,10 @@ async function init() {
     el("span", null, `Hello, ${me.data.full_name.split(" ")[0]}!`),
     el("span", "role", role),
   );
+  // Initials of the logged-in person, so everyone sees their own, never someone else's photo.
+  const initials = me.data.full_name.trim().split(/\s+/).slice(0, 2)
+    .map((part) => part.charAt(0).toUpperCase()).join("");
+  document.getElementById("avatar").textContent = initials || "?";
 
   // The totals are a nice extra: if they cannot load, the page simply leaves them out.
   const stats = await apiGet("/api/v1/items/stats");
