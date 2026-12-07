@@ -10,6 +10,7 @@ This file records what was actually run and what happened. Add a row every time 
 | 2 | 8 Nov 2026 | Development environment (Linux), after adding the SMS reply tests | 162 | **162 passed** |
 | 3 | | | | (fill in: run `python -m pytest` after applying the latest files, and paste the last line) |
 
+| 4 | 6 Dec 2026 | Abdulai's Windows computer, Python 3.13 | 185 | **185 passed** in 267.72 s (1 harmless library warning) |
 The tests use an in-memory database and a fake SMS sender, so they never send a real text.
 
 ## 2. Manual tests on the running app
